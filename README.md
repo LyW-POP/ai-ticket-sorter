@@ -24,4 +24,4 @@ n8n, Google Gemini, Google Sheets
 ![Workflow](workflow.png)
 
 ## Output
-![Google Sheet output](sheet.png)
+![Google Sheet output](sheets.png)
