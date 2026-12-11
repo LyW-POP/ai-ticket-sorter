@@ -19,3 +19,9 @@ Ticket: "I was charged twice this month and now my internet is also not working.
 
 ## Tools
 n8n, Google Gemini, Google Sheets
+
+## Workflow
+![Workflow](workflow.png)
+
+## Output
+![Google Sheet output](sheet.png)
